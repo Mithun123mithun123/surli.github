@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1f1c2c);
+    background-size:400% 400%;
+    animation:bgAnimation 10s ease infinite;
+}
+
+@keyframes bgAnimation{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Floating circles */
+
+.circle{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(255,255,255,0.1);
+    animation:float 10s infinite linear;
+}
+
+.circle:nth-child(1){
+    width:150px;
+    height:150px;
+    left:10%;
+    top:20%;
+}
+
+.circle:nth-child(2){
+    width:200px;
+    height:200px;
+    right:10%;
+    top:60%;
+    animation-duration:15s;
+}
+
+.circle:nth-child(3){
+    width:100px;
+    height:100px;
+    left:70%;
+    top:15%;
+    animation-duration:12s;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-40px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+    margin-bottom:50px;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00ffd5;
+}
+
+/* Hero */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    min-height:70vh;
+}
+
+.hero-text{
+    color:white;
+    max-width:600px;
+}
+
+.hero-text h1{
+    font-size:60px;
+}
+
+.hero-text span{
+    color:#00ffd5;
+}
+
+.hero-text p{
+    margin-top:15px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:#00ffd5;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+/* Profile Card */
+
+.profile-card{
+    width:320px;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.1);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    color:white;
+    box-shadow:0 0 25px rgba(0,0,0,0.3);
+}
+
+.profile-card img{
+    width:150px;
+    border-radius:50%;
+    margin-bottom:15px;
+}
+
+/* Sections */
+
+section{
+    margin-top:80px;
+}
+
+.section-title{
+    color:white;
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+/* Skills */
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill-box{
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:15px;
+    color:white;
+    text-align:center;
+    transition:0.4s;
+}
+
+.skill-box:hover{
+    transform:translateY(-10px);
+}
+
+/* Projects */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(15px);
+    border-radius:15px;
+    padding:20px;
+    color:white;
+    transition:0.4s;
+}
+
+.project:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    color:white;
+    padding:30px;
+    margin-top:50px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<div class="container">
+
+<nav>
+    <div class="logo">Portfolio</div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Skills</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+
+    <div class="hero-text">
+        <h1>Hello, I'm <span>Mithun</span></h1>
+        <h2>Computer Science Student</h2>
+
+        <p>
+            Passionate about Web Development,
+            AI Projects, Problem Solving and
+            creating innovative solutions that
+            make life easier.
+        </p>
+
+        <a href="#" class="btn">Download Resume</a>
+    </div>
+
+    <div class="profile-card">
+        <img src="https://via.placeholder.com/150" alt="">
+        <h2>Mithun K</h2>
+        <p>Bsc.computer Tecnologyt</p>
+        <p>Web Developer | AI Enthusiast</p>
+    </div>
+
+</div>
+
+<section>
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills">
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">JavaScript</div>
+        <div class="skill-box">Python</div>
+        <div class="skill-box">Machine Learning</div>
+        <div class="skill-box">SQL</div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <h3>Where's My Train Clone</h3>
+            <p>
+                Real-time train tracking and route
+                information system.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Food Waste Management</h3>
+            <p>
+                Connect restaurants with NGOs
+                to reduce food wastage.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Student AI Assistant</h3>
+            <p>
+                AI chatbot for helping students
+                with academics.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Contact</h2>
+
+    <div class="profile-card" style="margin:auto;">
+        <h3>Email</h3>
+        <p>mithunkarthik891@.com</p>
+
+        <h3 style="margin-top:15px;">Phone</h3>
+        <p>+91 8870273763</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Mithun Portfolio | Designed with ❤️
+</footer>
+
+</div>
+
+</body>
+</html>
